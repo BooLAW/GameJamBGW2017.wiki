@@ -31,13 +31,13 @@ In the menus:
 - B: return.
 
 In game:
-- A:
-- B:
-- X:
-- Y:
+- A: Hit balls that match the "A" button.
+- B: Hit balls that match the "B" button.
+- X: Hit balls that match the "X" button.
+- Y: Hit balls that match the "Y" button.
 
-- LB:
-- RB:
+- LB: Rotate cheerleaders to the left.
+- RB: Rotate cheerleaders to the right.
 
 
 
